@@ -154,7 +154,7 @@ EOT
         v.requires_compatibilities == null || (alltrue([for x in v.requires_compatibilities : contains(["EC2", "FARGATE", "EXTERNAL", "MANAGED_INSTANCES"], x)]))
       )
     ])
-    error_message = "must be one of: EC2, FARGATE, EXTERNAL, MANAGED_INSTANCES"
+    error_message = "must be one of: \"EC2\", \"FARGATE\", \"EXTERNAL\", \"MANAGED_INSTANCES\""
   }
   validation {
     condition = alltrue([
